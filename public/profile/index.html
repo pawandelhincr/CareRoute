@@ -1,0 +1,17 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=robots content="noindex,nofollow"><title>My profile | CareRoute India</title><link rel=stylesheet href="/guides.css">
+<style>
+main{max-width:980px;padding-bottom:70px}article{background:#eef8f5;padding:clamp(20px,4vw,36px);border-radius:22px;margin-bottom:24px}h1{font-size:clamp(40px,6vw,64px)}h2{font-size:32px}input,select{background:white;display:block;width:100%;padding:14px;border:1px solid #aacac5;font:16px Arial;border-radius:10px;margin:7px 0 18px}aside input{color:#103d41}button{background:#00796e;color:white}aside button{background:#b6f1d8;color:#103d41}button:hover{background:#00584e;color:white}.grid>*{min-width:0;overflow-wrap:anywhere}#cases div{border-bottom:1px solid #618582;padding:14px 0;line-height:1.6}#cases small{display:block;color:#c7ebe3}#signout[hidden],[hidden]{display:none!important}#guest{max-width:560px}#guest a,aside a{margin-top:20px}aside a{color:#b6f1d8}#email{overflow-wrap:anywhere}#badge{background:#00796e;color:white;border-radius:50%;display:inline-grid;place-items:center;width:52px;height:52px;margin-right:12px;font:24px Arial}
+</style>
+<div class=safetybar><a href="tel:112">Emergency in India · Call 112</a><a href="/safety/">Local help &amp; embassies ↗</a></div>
+<header><a class=brand href="/">CareRoute <span>India</span></a><a id=signout target=_top hidden href="/signout-with-chatgpt?return_to=/">Sign out</a></header>
+<main><div class=tag>Patient account</div><h1 id=heading>My profile</h1><p id=status role=status>Checking your account…</p>
+<article hidden id=guest><h2>Keep your journeys together</h2><p>Sign in with ChatGPT or create a ChatGPT account. Then save your CareRoute profile to track your journeys across devices.</p><a class=btn href="/signin-with-chatgpt?return_to=/profile/" target=_top>Continue with ChatGPT →</a><a href="/#journey">Track as a guest with a private code →</a></article>
+<div hidden id=member><div class=grid><article><h2><span id=badge></span>Personal details</h2><p id=email></p>
+<form id=edit><label>Display name<input id=display maxlength=80 required autocomplete=nickname></label>
+<label>Home country (optional)<input id=country maxlength=80 autocomplete=country-name></label>
+<label>Preferred language (optional)<input id=language maxlength=80></label>
+<label>Treatment city (optional)<select id=city><option value="">Undecided</option><option>Delhi</option><option>Noida</option><option>Gurugram</option><option>Ghaziabad</option><option>Other</option></select></label>
+<p>Keep medical and passport details out of your profile. New journeys started while signed in will be linked after you save your profile.</p>
+<button id=save>Create account</button><p id=note role=status></p></form></article>
+<aside><h2>My journeys</h2><p id=empty>Save your profile to link a journey.</p><div id=cases></div>
+<div hidden id=tools><a href="/#journey">Start a journey →</a><br><button id=refresh>Refresh status</button><hr><form id=link><label>Link an existing journey<input id=private type=password placeholder="Private tracking code" autocomplete=off required maxlength=60></label><button>Link journey</button></form><p id=message role=status></p><small>Keep your original code for guest tracking and reviews. Only link your own journeys.</small></div></aside></div></div></main><script src="/profile.js"></script></html>

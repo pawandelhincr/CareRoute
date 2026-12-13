@@ -1,0 +1,17 @@
+#ask,#panel{position:fixed;bottom:18px;right:18px;z-index:8;box-shadow:0 8px 40px #12373333}
+#ask{background:#103d41;color:white;width:199px}
+#panel{width:min(385px,calc(100vw - 24px));height:min(555px,90dvh);border-radius:22px;overflow:hidden;background:white;flex-direction:column;font:15px/1.45 Arial}
+#panel:not([hidden]){display:flex}
+#panel header{background:#103d41;color:white;width:100%;padding:16px;height:auto}
+#panel button{padding:9px 12px;font-size:14px}
+#panel small{display:block;color:#c8ede5}
+#log{background:#eff7f5;flex:1;overflow:auto;padding:14px;overscroll-behavior:contain}
+#log div{background:white;width:fit-content;max-width:90%;padding:11px 14px;margin-bottom:10px;border-radius:15px 15px 15px 2px;overflow-wrap:anywhere}
+#log .mine{margin-left:auto;background:#00796e;color:white;border-radius:15px 15px 2px}
+#panel form,#topics{display:flex;gap:6px;padding:10px;flex-wrap:wrap}
+#panel input{flex:1;min-width:0;font-size:16px}
+#panel a{justify-content:center;color:#00796e;padding:0 0 14px;font-size:14px}
+#panel #topics button{font-size:13px;padding:8px}
+@media(max-width:500px){#panel{right:12px;bottom:10px}}
+@media print{#ask,#panel{display:none!important}}
+.chat[hidden],#ask[hidden]{display:none}

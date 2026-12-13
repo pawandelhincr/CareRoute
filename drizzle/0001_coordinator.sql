@@ -1,0 +1,1 @@
+CREATE TABLE coordinator (slot INTEGER PRIMARY KEY CHECK(slot=1), owner TEXT NOT NULL);
