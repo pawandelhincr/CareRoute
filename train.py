@@ -19,4 +19,4 @@ samples=[(q,i) for i,g in enumerate(groups.splitlines()) for q in g.split('|')]
 v=TfidfVectorizer(analyzer='char',ngram_range=(3,4))
 x=v.fit_transform([' '+q+' ' for q,i in samples])
 data=[{k:round(float(n),4) for k,n in zip(v.get_feature_names_out(),v.idf_)},[[i,{str(k):round(float(n),4) for k,n in zip(row.indices,row.data)}] for (_,i),row in zip(samples,x)],v.get_feature_names_out().tolist()]
-open('dist/model.js','w').write('const faqModel='+json.dumps(data)+';')
+open('public/model.js','w').write('const faqModel='+json.dumps(data)+';')
